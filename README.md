@@ -4,7 +4,9 @@
 
 I build search systems and computer vision models. One question I keep coming back to is **when does a more complex model earn its keep?** I measure how much it improves the result, how long it takes, and where it fails.
 
-🎓 MSc in Technology Management · [LinkedIn](https://www.linkedin.com/in/alireza-asa-di-02096129b/)
+🎓 MSc in Technology Management
+
+🌐 [Portfolio](https://alireza-ai-portfolio.pages.dev/) · 💼 [LinkedIn](https://www.linkedin.com/in/alireza-asa-di-02096129b/)
 
 ## 🔍 Two experiments
 
