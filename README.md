@@ -4,7 +4,7 @@
 
 I build search systems and computer vision models. One question I keep coming back to is **when does a more complex model earn its keep?** I measure how much it improves the result, how long it takes, and where it fails.
 
-🎓 MSc in Technology Management
+🎓 MSc in Technology Management · [LinkedIn](https://www.linkedin.com/in/alireza-asa-di-02096129b/)
 
 ## 🔍 Two experiments
 
@@ -21,4 +21,4 @@ For the IAAA challenge, I switched from predicting urgency directly to estimatin
 
 ![Python, PyTorch, Docker, Bash, Git and GitHub Actions](https://skillicons.dev/icons?i=python,pytorch,docker,bash,git,githubactions&perline=6)
 
-[Browse my repositories](https://github.com/osint2030?tab=repositories&type=source) · [Recent commits](https://github.com/search?q=author%3Aosint2030+user%3Aosint2030&type=commits&s=committer-date&o=desc) · [Get in touch via a public issue](https://github.com/osint2030/osint2030/issues/new)
+[Browse my repositories](https://github.com/osint2030?tab=repositories&type=source) · [Recent commits](https://github.com/search?q=author%3Aosint2030+user%3Aosint2030&type=commits&s=committer-date&o=desc)
